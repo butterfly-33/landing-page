@@ -1,0 +1,26 @@
+h1{
+    color: rgb(66, 4, 82);
+}
+
+
+body{
+background-color: rgba(146, 89, 163, 0.849);
+}
+#header{
+
+    color: rgb(242, 243, 245);
+    text-transform: capitalize;
+}
+#featvre-section{
+    color: rgb(42, 5, 66);
+    text-transform: capitalize;
+
+}
+h2{
+    color: aliceblue;
+    text-shadow: 5px 5px 1px rgb(75, 10, 78);
+}
+div{
+background-color: rgba(102, 37, 121, 0.74);
+box-shadow: -5px 5px 10px 5px rgba(231, 219, 219, 0.616);
+}
